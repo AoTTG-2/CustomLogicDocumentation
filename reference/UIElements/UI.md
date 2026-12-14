@@ -97,7 +97,7 @@ When button is pressed, OnButtonClick is called in Main with buttonName paramete
 > - `callback`: The callback name that will be passed to OnButtonClick in Main.
 > - `label`: The button display text.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function AddPopupButtons(popupName: string, callbacks: <a data-footnote-ref href="#user-content-fn-3">List</a><string>, labels: <a data-footnote-ref href="#user-content-fn-3">List</a><string>)</code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function AddPopupButtons(popupName: string, callbacks: <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;, labels: <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;)</code></pre>
 > Adds a list of buttons in a row to the popup.
 > 
 > **Parameters**:
@@ -260,7 +260,7 @@ The slider will snap to values at multiples of the tick interval.
 > - `valueChangedEvent`: The function that will be called when slider value changes.
 > 
 > **Returns**: A new SliderInt.
-<pre class="language-typescript"><code class="lang-typescript">function Dropdown(choices: <a data-footnote-ref href="#user-content-fn-3">List</a><string>, defaultIndex: int = 0, label: string = "", valueChangedEvent: function = null) -> <a data-footnote-ref href="#user-content-fn-111">Dropdown</a></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Dropdown(choices: <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;, defaultIndex: int = 0, label: string = "", valueChangedEvent: function = null) -> <a data-footnote-ref href="#user-content-fn-111">Dropdown</a></code></pre>
 > Creates a new `Dropdown` with a list of choices and optional label and value changed event.
 > 
 > **Parameters**:

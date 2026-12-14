@@ -18,7 +18,7 @@ String manipulation functions.
 > - `decimals`: The number of decimal places.
 > 
 > **Returns**: The formatted string.
-<pre class="language-typescript"><code class="lang-typescript">function FormatFromList(str: string, list: <a data-footnote-ref href="#user-content-fn-3">List</a><string>) -> string</code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FormatFromList(str: string, list: <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;) -> string</code></pre>
 > Equivalent to C# string.format(string, List<string>).
 > 
 > **Parameters**:
@@ -26,7 +26,7 @@ String manipulation functions.
 > - `list`: The list of values to format.
 > 
 > **Returns**: The formatted string.
-<pre class="language-typescript"><code class="lang-typescript">function Split(toSplit: string, splitter: string|List<string>, removeEmptyEntries: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a><string></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Split(toSplit: string, splitter: string|List&lt;string&gt;, removeEmptyEntries: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;</code></pre>
 > Split the string into a list. Can pass in either a string to split on or a list of strings to split on,
 the last optional param can remove all empty entries.
 > 
@@ -36,7 +36,7 @@ the last optional param can remove all empty entries.
 > - `removeEmptyEntries`: Whether to remove empty entries from the result.
 > 
 > **Returns**: A list of strings.
-<pre class="language-typescript"><code class="lang-typescript">function Join(list: <a data-footnote-ref href="#user-content-fn-3">List</a><object>, separator: string) -> string</code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Join(list: <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;object&gt;, separator: string) -> string</code></pre>
 > Joins a list of values into a single string with the specified separator.
 > 
 > **Parameters**:

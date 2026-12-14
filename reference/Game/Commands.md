@@ -33,7 +33,7 @@ cannot override a built-in command.
 > - `autofill`: Optional chat autofill mode for the argument: "None" (default), "PlayerID" (single player target), or "PlayerIDList" (multiple space separated player targets).
 > 
 > **Returns**: True if the command was registered, false if the name is invalid or already used by a built-in command.
-<pre class="language-typescript"><code class="lang-typescript">function ParseCommands(text: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><string></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function ParseCommands(text: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;string&gt;</code></pre>
 > Parses a raw string into a list of arguments, split by whitespace. Text wrapped in matching
 double or single quotes is bundled together into a single argument (the quotes are stripped).
 > 

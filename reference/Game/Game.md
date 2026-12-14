@@ -187,7 +187,7 @@ Only the master client can call this.
 > - `rotationY`: The Y rotation in degrees (default: 0).
 > 
 > **Returns**: The spawned titan, or null if not master client.
-<pre class="language-typescript"><code class="lang-typescript">function SpawnTitans(type: string, count: int) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-30">Titan</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function SpawnTitans(type: string, count: int) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-30">Titan</a>&gt;</code></pre>
 > Spawn titans.
 > 
 > **Parameters**:
@@ -202,7 +202,7 @@ Only the master client can call this.
 > - `type`: The type of titan to spawn. Refer to [TitanTypeEnum](../Enums/TitanTypeEnum.md)
 > - `count`: The number of titans to spawn.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function SpawnTitansAt(type: string, count: int, position: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, rotationY: float = 0) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-30">Titan</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function SpawnTitansAt(type: string, count: int, position: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, rotationY: float = 0) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-30">Titan</a>&gt;</code></pre>
 > Spawn titans at a position.
 > 
 > **Parameters**:

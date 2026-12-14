@@ -53,7 +53,7 @@ List(parameterValues: Object) // Creates a list with the specified values.
 <pre class="language-typescript"><code class="lang-typescript">function Clear()</code></pre>
 > Clear all list elements.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Get(index: int) -> <a data-footnote-ref href="#user-content-fn-127">Object</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Get(index: int) -> <a data-footnote-ref href="#user-content-fn-127">Object</a>&lt;T&gt;</code></pre>
 > Get the element at the specified index.
 > 
 > **Parameters**:
@@ -106,13 +106,13 @@ List(parameterValues: Object) // Creates a list with the specified values.
 > **Parameters**:
 > - `method`: The comparison method that returns an int: negative if a < b, 0 if a == b, positive if a > b.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Filter(method: function) -> <a data-footnote-ref href="#user-content-fn-3">List</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Filter(method: function) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;T&gt;</code></pre>
 > Filter the list using a custom method, expects a method with the signature bool method(element).
 > 
 > **Parameters**:
 > - `method`: The predicate method that returns true for elements to keep.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Map(method: function) -> <a data-footnote-ref href="#user-content-fn-3">List</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Map(method: function) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;T&gt;</code></pre>
 > Map the list using a custom method, expects a method with the signature object method(element).
 > 
 > **Parameters**:
@@ -125,13 +125,13 @@ List(parameterValues: Object) // Creates a list with the specified values.
 > - `method`: The accumulation method that combines the accumulator with each element.
 > - `initialValue`: The initial accumulator value.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Randomize() -> <a data-footnote-ref href="#user-content-fn-3">List</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Randomize() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;T&gt;</code></pre>
 > Returns a randomized version of the list.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function ToSet() -> <a data-footnote-ref href="#user-content-fn-6">Set</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function ToSet() -> <a data-footnote-ref href="#user-content-fn-6">Set</a>&lt;T&gt;</code></pre>
 > Convert the list to a set.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Copy() -> <a data-footnote-ref href="#user-content-fn-3">List</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Copy() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;T&gt;</code></pre>
 > Copy the list to a new list.
 > 
 

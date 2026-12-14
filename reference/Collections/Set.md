@@ -91,7 +91,7 @@ Set(parameterValues: Object) // Creates a set with the specified values.
 > **Parameters**:
 > - `set`: The set to compare with.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function ToList() -> <a data-footnote-ref href="#user-content-fn-3">List</a><T></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function ToList() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;T&gt;</code></pre>
 > Convert the set to a list.
 > 
 

@@ -21,7 +21,7 @@ Dict(capacity: int) // Creates a dictionary with the specified capacity.
 <pre class="language-typescript"><code class="lang-typescript">function Clear()</code></pre>
 > Clears the dictionary.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function Get(key: <a data-footnote-ref href="#user-content-fn-127">Object</a>, defaultValue: <a data-footnote-ref href="#user-content-fn-127">Object</a> = null) -> <a data-footnote-ref href="#user-content-fn-127">Object</a><V></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function Get(key: <a data-footnote-ref href="#user-content-fn-127">Object</a>, defaultValue: <a data-footnote-ref href="#user-content-fn-127">Object</a> = null) -> <a data-footnote-ref href="#user-content-fn-127">Object</a>&lt;V&gt;</code></pre>
 > Gets a value from the dictionary.
 > 
 > **Parameters**:

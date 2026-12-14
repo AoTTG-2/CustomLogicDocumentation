@@ -32,7 +32,7 @@ Game.Print(result.Collider);
 <pre class="language-typescript"><code class="lang-typescript">function LineCastWithMask(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, mask: int) -> <a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a></code></pre>
 > Performs a line cast between two points, specify what to detect with a physics layer mask, returns a LineCastHitResult object
 > 
-<pre class="language-typescript"><code class="lang-typescript">function LineCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function LineCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>&gt;</code></pre>
 > Performs a line cast between two points and returns a LineCastHitResult object for each element hit.
 > 
 > **Parameters**:
@@ -54,7 +54,7 @@ Game.Print(result.Collider);
 <pre class="language-typescript"><code class="lang-typescript">function SphereCastWithMask(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, radius: float, mask: int) -> <a data-footnote-ref href="#user-content-fn-127">Object</a></code></pre>
 > Performs a sphere cast between two points, specify what to detect with a physics layer mask, returns the object hit (Human, Titan, etc...).
 > 
-<pre class="language-typescript"><code class="lang-typescript">function SphereCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, radius: float, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function SphereCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, radius: float, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>&gt;</code></pre>
 > Performs a sphere cast between two points and returns a LineCastHitResult object for each element hit.
 > 
 > **Parameters**:
@@ -75,7 +75,7 @@ Game.Print(result.Collider);
 > - `collideWith`: The collision layer to check against. Refer to [CollideWithEnum](../Enums/CollideWithEnum.md)
 > 
 > **Returns**: The object hit (Human, Titan, etc...), or null if nothing was hit.
-<pre class="language-typescript"><code class="lang-typescript">function BoxCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, dimensions: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, orientation: <a data-footnote-ref href="#user-content-fn-4">Quaternion</a>, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function BoxCastAll(start: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, end: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, dimensions: <a data-footnote-ref href="#user-content-fn-8">Vector3</a>, orientation: <a data-footnote-ref href="#user-content-fn-4">Quaternion</a>, collideWith: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-2">LineCastHitResult</a>&gt;</code></pre>
 > Performs a box cast between two points and returns a LineCastHitResult object for each element hit.
 > 
 > **Parameters**:

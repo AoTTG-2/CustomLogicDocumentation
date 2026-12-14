@@ -113,7 +113,7 @@ and finally the default language. Throws an exception if the key is not found in
 > - `key`: The key of the localized string.
 > - `value`: The localized string value.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function RegisterLanguage(language: string, strings: <a data-footnote-ref href="#user-content-fn-1">Dict</a><string,string>)</code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function RegisterLanguage(language: string, strings: <a data-footnote-ref href="#user-content-fn-1">Dict</a>&lt;string,string&gt;)</code></pre>
 > Register a single-level (non-recursive) fallback: if a string is not found in 'fromLanguage',
 the system will search only in 'toLanguage', without chaining further.
 > 

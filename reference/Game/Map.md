@@ -4,7 +4,7 @@ Inherits from [Object](../objects/Object.md)
 Finding, creating, and destroying map objects.
 
 ### Static Methods
-<pre class="language-typescript"><code class="lang-typescript">function FindAllMapObjects() -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindAllMapObjects() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find all map objects.
 > 
 > **Returns**: A list of all map objects.
@@ -15,14 +15,14 @@ Finding, creating, and destroying map objects.
 > - `objectName`: The name of the map object to find.
 > 
 > **Returns**: The map object if found, null otherwise.
-<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByName(objectName: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByName(objectName: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find all map objects by name.
 > 
 > **Parameters**:
 > - `objectName`: The name of the map objects to find.
 > 
 > **Returns**: A list of map objects with the specified name.
-<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByRegex(pattern: string, sorted: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByRegex(pattern: string, sorted: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find all map objects by regex pattern.
 > 
 > **Parameters**:
@@ -37,7 +37,7 @@ Finding, creating, and destroying map objects.
 > - `className`: The class name of the component to search for.
 > 
 > **Returns**: The first map object with the specified component, or null if not found.
-<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByComponent(className: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByComponent(className: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find all map objects by component.
 > 
 > **Parameters**:
@@ -58,14 +58,14 @@ Finding, creating, and destroying map objects.
 > - `tag`: The tag to search for.
 > 
 > **Returns**: The first map object with the specified tag, or null if not found.
-<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByTag(tag: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByTag(tag: string) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find all map objects by tag.
 > 
 > **Parameters**:
 > - `tag`: The tag to search for.
 > 
 > **Returns**: A list of map objects with the specified tag.
-<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByPlayer(player: <a data-footnote-ref href="#user-content-fn-27">Player</a>) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function FindMapObjectsByPlayer(player: <a data-footnote-ref href="#user-content-fn-27">Player</a>) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Find a map objects of Player.
 > 
 > **Parameters**:

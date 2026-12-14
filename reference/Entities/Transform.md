@@ -37,7 +37,7 @@ Overloads operators:
 > - `name`: The name of the child transform to find.
 > 
 > **Returns**: The child transform if found, null otherwise.
-<pre class="language-typescript"><code class="lang-typescript">function GetTransforms() -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-31">Transform</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function GetTransforms() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-31">Transform</a>&gt;</code></pre>
 > Gets all child transforms.
 > 
 > **Returns**: A list of all child transforms.
@@ -128,7 +128,7 @@ Overloads operators:
 > **Parameters**:
 > - `enabled`: Whether to enable or disable the renderers.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function GetColliders(recursive: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-12">Collider</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function GetColliders(recursive: bool = False) -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-12">Collider</a>&gt;</code></pre>
 > Gets colliders of the transform.
 > 
 > **Parameters**:

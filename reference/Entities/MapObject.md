@@ -133,7 +133,7 @@ This changes whether the colliders are physical, region triggers, or disabled.
 > - `name`: The name of the child object to get.
 > 
 > **Returns**: The child object if found, null otherwise.
-<pre class="language-typescript"><code class="lang-typescript">function GetChildren() -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-25">MapObject</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function GetChildren() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-25">MapObject</a>&gt;</code></pre>
 > Get all child objects.
 > 
 > **Returns**: A list of all child objects.
@@ -175,7 +175,7 @@ This changes whether the colliders are physical, region triggers, or disabled.
 <pre class="language-typescript"><code class="lang-typescript">function GetBoundsExtents() -> <a data-footnote-ref href="#user-content-fn-8">Vector3</a></code></pre>
 > Get the bounds extents.
 > 
-<pre class="language-typescript"><code class="lang-typescript">function GetCorners() -> <a data-footnote-ref href="#user-content-fn-3">List</a><<a data-footnote-ref href="#user-content-fn-8">Vector3</a>></code></pre>
+<pre class="language-typescript"><code class="lang-typescript">function GetCorners() -> <a data-footnote-ref href="#user-content-fn-3">List</a>&lt;<a data-footnote-ref href="#user-content-fn-8">Vector3</a>&gt;</code></pre>
 > Get the corners of the bounds.
 > 
 <pre class="language-typescript"><code class="lang-typescript">function HasTag(tag: string) -> bool</code></pre>
